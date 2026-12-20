@@ -22,9 +22,10 @@
 <td width="34%" valign="top"><strong>Built</strong><p><a href="https://github.com/aayush-1105/VanguardAI">VanguardAI</a> · LLM API Gateway<br /><a href="https://github.com/aayush-1105/Metadata-Pipeline">Metadata-Pipeline</a> · <a href="https://github.com/aayush-1105/Portfolio">Portfolio</a></p></td>
 <td width="33%" valign="top"><strong>Activity</strong><p>205+ GitHub contributions<br />134+ LeetCode solutions synced</p></td>
 </tr>
+<tr>
+<td colspan="3"><sub><strong>Core areas:</strong> semantic caching &amp; hybrid RAG · ML risk pipelines &amp; SHAP · systems programming in C · full-stack TypeScript</sub></td>
+</tr>
 </table>
-
-<p><sub>Core areas: semantic caching &amp; hybrid RAG · ML risk pipelines &amp; SHAP · systems programming in C · full-stack TypeScript.</sub></p>
 
 <h2>Selected work</h2>
 
