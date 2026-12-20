@@ -19,7 +19,7 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top"><strong>Focus</strong><p>Distributed Systems &amp; LLM Infra<br />Python · C · TypeScript · ML</p></td>
-<td width="34%" valign="top"><strong>Built</strong><p><a href="https://github.com/aayush-1105/VanguardAI">VanguardAI</a> · LLM API Gateway<br /><a href="https://github.com/aayush-1105/Metadata-Pipeline">Metadata-Pipeline</a> · <a href="https://github.com/aayush-1105/Portfolio">Portfolio</a></p></td>
+<td width="34%" valign="top"><strong>Built</strong><p><a href="https://github.com/aayush-1105/VanguardAI">VanguardAI</a> · <a href="https://github.com/Aditya-C-S/AI-Powered-CI-CD-Failure-Predictor-and-RCA">CI/CD Predictor</a><br /><a href="https://github.com/aayush-1105/Metadata-Pipeline">Metadata-Pipeline</a> · <a href="https://github.com/aayush-1105/Portfolio">Portfolio</a></p></td>
 <td width="33%" valign="top"><strong>Activity</strong><p>205+ GitHub contributions<br />134+ LeetCode solutions synced</p></td>
 </tr>
 <tr>
@@ -31,23 +31,28 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=aayush-1105&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F145672897%3Fv%3D4&amp;repos=aayush-1105%2FVanguardAI%2Caayush-1105%2FMetadata-Pipeline%2Caayush-1105%2FPortfolio&amp;v=recruiter-projects-1&amp;mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=aayush-1105&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F145672897%3Fv%3D4&amp;repos=aayush-1105%2FVanguardAI%2Caayush-1105%2FMetadata-Pipeline%2Caayush-1105%2FPortfolio&amp;v=recruiter-projects-1&amp;mode=dark" width="100%" alt="Aayush Jha selected repositories" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=aayush-1105&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F145672897%3Fv%3D4&amp;repos=aayush-1105%2FVanguardAI%2CAditya-C-S%2FAI-Powered-CI-CD-Failure-Predictor-and-RCA%2Caayush-1105%2FMetadata-Pipeline%2Caayush-1105%2FPortfolio&amp;v=recruiter-projects-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=aayush-1105&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F145672897%3Fv%3D4&amp;repos=aayush-1105%2FVanguardAI%2CAditya-C-S%2FAI-Powered-CI-CD-Failure-Predictor-and-RCA%2Caayush-1105%2FMetadata-Pipeline%2Caayush-1105%2FPortfolio&amp;v=recruiter-projects-1&amp;mode=dark" width="100%" alt="Aayush Jha selected repositories" />
 </picture>
 </p>
 
 <table width="100%">
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <h3><a href="https://github.com/aayush-1105/VanguardAI">VanguardAI</a></h3>
-<p>High-performance LLM API gateway in FastAPI and Docker routing across 11 cloud providers and 3 local servers. Features sub-30ms Qdrant semantic caching, hybrid RAG (BM25 + RRF + cross-encoder reranking), 3-state circuit breakers, prompt guardrails, and Redis-backed PII tokenization (300s TTL).</p>
+<p>LLM API gateway in FastAPI and Docker routing across 11 cloud providers and 3 local servers. Features sub-30ms Qdrant semantic caching, hybrid RAG (BM25 + RRF + cross-encoder), 3-state circuit breakers, prompt guardrails, and Redis PII tokenization.</p>
 <p><sub>Python · FastAPI · Qdrant · Redis · Docker · Streamlit</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Aditya-C-S/AI-Powered-CI-CD-Failure-Predictor-and-RCA">CI/CD Failure Predictor &amp; RCA</a></h3>
+<p>Pre-push CI/CD failure prediction and root cause analysis system combining a LightGBM metadata risk gatekeeper with a PyTorch BiLSTM log classifier, Neo4j dependency impact graphs, SHAP explainability, and a FastAPI + Streamlit dashboard.</p>
+<p><sub>Python · FastAPI · LightGBM · PyTorch · Neo4j · SHAP</sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/aayush-1105/Metadata-Pipeline">Metadata-Pipeline</a></h3>
-<p>Pre-build CI/CD failure predictor (Module I of <a href="https://github.com/Aditya-C-S/AI-Powered-CI-CD-Failure-Predictor-and-RCA">CI/CD Failure Predictor</a>). Extracts 38 git, PR &amp; CI features; LightGBM + Platt Scaling achieves <code>0.858</code> ROC-AUC on 919,833 builds for <code>&lt;3ms</code> FastAPI risk gating with SHAP.</p>
+<p>Standalone Module I of the CI/CD predictor: extracts 38 git, PR &amp; CI features via GitHub API/webhooks; LightGBM + Platt Scaling achieves <code>0.858</code> ROC-AUC on 919,833 builds for <code>&lt;3ms</code> FastAPI risk gating with SHAP.</p>
 <p><sub>Python · LightGBM · FastAPI · SHAP · Scikit-learn</sub></p>
 </td>
 <td width="50%" valign="top">
