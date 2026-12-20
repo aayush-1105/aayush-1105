@@ -18,9 +18,9 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Focus</h3><p>Distributed systems, LLM gateways &amp; applied ML in Python, C, and TypeScript.</p></td>
-<td width="34%" valign="top"><h3>Built</h3><p>VanguardAI (LLM proxy), Metadata-Pipeline (CI/CD ML), and Next.js portfolio.</p></td>
-<td width="33%" valign="top"><h3>Activity</h3><p>200+ contributions in the last year · 134+ LeetCode solutions synced.</p></td>
+<td width="33%" valign="top"><strong>Focus</strong><p>Distributed Systems &amp; LLM Infra<br />Applied ML · Python · C · TypeScript</p></td>
+<td width="34%" valign="top"><strong>Built</strong><p><a href="https://github.com/aayush-1105/VanguardAI">VanguardAI</a> · LLM API Gateway<br /><a href="https://github.com/aayush-1105/Metadata-Pipeline">Metadata-Pipeline</a> · <a href="https://github.com/aayush-1105/Portfolio">Portfolio</a></p></td>
+<td width="33%" valign="top"><strong>Activity</strong><p>205+ GitHub contributions (1 yr)<br />134+ LeetCode solutions synced</p></td>
 </tr>
 </table>
 
