@@ -68,12 +68,9 @@
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top"><strong>Languages</strong><br /><sub>Python · C · TypeScript · JavaScript · SQL · HTML/CSS</sub></td>
-<td width="50%" valign="top"><strong>Backend &amp; Infra</strong><br /><sub>FastAPI · Docker · Redis · Qdrant · Apache Kafka · PostgreSQL</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><strong>ML &amp; Data</strong><br /><sub>PyTorch · LightGBM · Scikit-learn · SHAP · Pandas · NumPy</sub></td>
-<td width="50%" valign="top"><strong>Frontend &amp; Testing</strong><br /><sub>Next.js · React · Tailwind CSS · Streamlit · Pytest · Appium</sub></td>
+<td width="33%" valign="top"><strong>Languages &amp; Web</strong><p>Python, C, TypeScript, JavaScript, SQL, Next.js, React, Tailwind CSS</p></td>
+<td width="34%" valign="top"><strong>Backend &amp; Infra</strong><p>FastAPI, Docker, Redis, Qdrant, Apache Kafka, PostgreSQL, GitHub Actions</p></td>
+<td width="33%" valign="top"><strong>ML &amp; Evaluation</strong><p>PyTorch, LightGBM, Scikit-learn, SHAP, Streamlit, Pytest, Locust, Appium</p></td>
 </tr>
 </table>
 
